@@ -1,15 +1,9 @@
 {
-  "version": 1,
+  "version": 2,
   "updated": "2026-12-25",
-  "add": [
-    {
-      "name": "haohuazy.com",
-      "url": "https://www.haohuazy.com/api.php/provide/vod/"
-    },
-    {
-      "name": "ffzy.tv",
-      "url": "http://www.ffzy.tv/api.php/provide/vod/"
-    }
-  ],
-  "dead": []
+  "add": [],
+  "dead": [
+    "https://www.haohuazy.com/api.php/provide/vod/",
+    "http://www.ffzy.tv/api.php/provide/vod/"
+  ]
 }
