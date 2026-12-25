@@ -1,8 +1,9 @@
 {
-  "version": 5,
+  "version": 4,
   "updated": "2026-12-25",
   "add": [],
   "dead": [
-    "https://jisuzy.tv/api.php/provide/vod/"
+    "https://www.haohuazy.com/api.php/provide/vod/",
+    "http://www.ffzy.tv/api.php/provide/vod/"
   ]
 }
